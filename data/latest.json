@@ -1,19 +1,23 @@
 {
  "meta": {
   "asOf": "2026-11-30",
-  "generatedAt": "2026-12-01 05:06 EST",
+  "generatedAt": "2026-12-01 06:08 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "ok",
   "messages": [],
   "spinAdjustments": [],
   "filledFromCache": [
-   "SNDK 2026-11-20",
-   "SNDK 2026-11-23",
-   "SNDK 2026-11-24",
-   "SNDK 2026-11-25",
-   "SNDK 2026-11-27",
-   "SNDK 2026-11-30"
+   "GEHC 2026-11-16",
+   "GEHC 2026-11-17",
+   "GEHC 2026-11-18",
+   "GEHC 2026-11-19",
+   "GEHC 2026-11-20",
+   "GEHC 2026-11-23",
+   "GEHC 2026-11-24",
+   "GEHC 2026-11-25",
+   "GEHC 2026-11-27",
+   "GEHC 2026-11-30"
   ],
   "source": "Yahoo Finance"
  },
@@ -28,11 +32,11 @@
    "endLevel": 27065.43,
    "change": 339.04,
    "changePct": 1.27,
-   "constituentSum": 335.39,
-   "residual": 3.65,
-   "top50Sum": 346.51,
+   "constituentSum": 336.81,
+   "residual": 2.23,
+   "top50Sum": 347.14,
    "advancers": 49,
-   "decliners": 52
+   "decliners": 51
   },
   {
    "period": "1W",
@@ -44,9 +48,9 @@
    "endLevel": 27065.43,
    "change": 319.33,
    "changePct": 1.19,
-   "constituentSum": 298.66,
-   "residual": 20.67,
-   "top50Sum": 260.01,
+   "constituentSum": 300.08,
+   "residual": 19.25,
+   "top50Sum": 260.61,
    "advancers": 75,
    "decliners": 26
   },
@@ -60,9 +64,9 @@
    "endLevel": 27065.43,
    "change": -1319.42,
    "changePct": -4.65,
-   "constituentSum": -1330.88,
-   "residual": 11.46,
-   "top50Sum": -1368.45,
+   "constituentSum": -1329.45,
+   "residual": 10.03,
+   "top50Sum": -1367.84,
    "advancers": 47,
    "decliners": 54
   },
@@ -76,9 +80,9 @@
    "endLevel": 27065.43,
    "change": 1815.58,
    "changePct": 7.19,
-   "constituentSum": 1826.13,
-   "residual": -10.55,
-   "top50Sum": 1694.83,
+   "constituentSum": 1835.01,
+   "residual": -19.43,
+   "top50Sum": 1695.56,
    "advancers": 57,
    "decliners": 44
   },
@@ -92,9 +96,9 @@
    "endLevel": 27065.43,
    "change": 1630.54,
    "changePct": 6.41,
-   "constituentSum": 1759.19,
-   "residual": -128.65,
-   "top50Sum": 1554.58,
+   "constituentSum": 1766.9,
+   "residual": -136.37,
+   "top50Sum": 1555.3,
    "advancers": 55,
    "decliners": 46
   }
@@ -103,107 +107,107 @@
   "1D": [
    {
     "ticker": "MU",
-    "points": 62.82
+    "points": 62.93
    },
    {
     "ticker": "GOOGL",
-    "points": 54.32
+    "points": 54.42
    },
    {
     "ticker": "GOOG",
-    "points": 49.03
+    "points": 49.12
    },
    {
     "ticker": "PANW",
-    "points": 38.97
+    "points": 39.04
    },
    {
     "ticker": "TSLA",
-    "points": 31.9
+    "points": 31.96
    }
   ],
   "1W": [
    {
     "ticker": "NVDA",
-    "points": -141.03
+    "points": -140.99
    },
    {
     "ticker": "TSLA",
-    "points": 65.67
+    "points": 65.73
    },
    {
     "ticker": "AMD",
-    "points": -53.38
+    "points": -53.37
    },
    {
     "ticker": "PANW",
-    "points": 52.93
+    "points": 53.0
    },
    {
     "ticker": "META",
-    "points": 49.46
+    "points": 49.47
    }
   ],
   "1M": [
    {
     "ticker": "NVDA",
-    "points": -587.39
+    "points": -587.34
    },
    {
     "ticker": "MU",
-    "points": -280.05
+    "points": -279.94
    },
    {
     "ticker": "AMD",
-    "points": -159.72
+    "points": -159.71
    },
    {
     "ticker": "MSFT",
-    "points": -119.91
+    "points": -119.95
    },
    {
     "ticker": "AMZN",
-    "points": 91.33
+    "points": 91.37
    }
   ],
   "YTD": [
    {
     "ticker": "MU",
-    "points": 585.1
+    "points": 585.21
    },
    {
     "ticker": "AAPL",
-    "points": 559.05
+    "points": 558.99
    },
    {
     "ticker": "AMD",
-    "points": 444.89
+    "points": 444.9
    },
    {
     "ticker": "NVDA",
-    "points": -382.65
+    "points": -382.61
    },
    {
     "ticker": "PANW",
-    "points": 230.19
+    "points": 230.26
    }
   ],
   "1Y": [
    {
     "ticker": "MU",
-    "points": 655.73
+    "points": 655.84
    },
    {
     "ticker": "AAPL",
-    "points": 511.47
+    "points": 511.41
    },
    {
     "ticker": "AMD",
-    "points": 437.88
+    "points": 437.89
    },
    {
     "ticker": "NVDA",
-    "points": -275.42
+    "points": -275.38
    },
    {
     "ticker": "NFLX",
