@@ -1,15 +1,20 @@
 {
  "meta": {
   "asOf": "2026-11-30",
-  "generatedAt": "2026-12-01 04:31 EST",
+  "generatedAt": "2026-12-01 05:06 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
-  "status": "warn",
-  "messages": [
-   "2026-11-24: contributions miss the index move by +14.1 pts. Likely an index change (rebalance, addition or removal): refresh the weights seed."
-  ],
+  "status": "ok",
+  "messages": [],
   "spinAdjustments": [],
-  "filledFromCache": [],
+  "filledFromCache": [
+   "SNDK 2026-11-20",
+   "SNDK 2026-11-23",
+   "SNDK 2026-11-24",
+   "SNDK 2026-11-25",
+   "SNDK 2026-11-27",
+   "SNDK 2026-11-30"
+  ],
   "source": "Yahoo Finance"
  },
  "index_moves": [
