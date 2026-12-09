@@ -1,7 +1,7 @@
 {
  "meta": {
   "asOf": "2026-12-08",
-  "generatedAt": "2026-12-08 23:58 EST",
+  "generatedAt": "2026-12-09 01:00 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "ok",
@@ -54,7 +54,7 @@
    "change": -298.61,
    "changePct": -1.11,
    "constituentSum": -332.78,
-   "residual": 34.16,
+   "residual": 34.17,
    "top50Sum": -361.98,
    "advancers": 55,
    "decliners": 46
