@@ -1,24 +1,15 @@
 {
  "meta": {
-  "asOf": "2026-12-18",
-  "generatedAt": "2026-12-21 21:19 EST",
+  "asOf": "2026-12-21",
+  "generatedAt": "2026-12-21 21:49 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
-  "status": "ok",
-  "messages": [],
-  "spinAdjustments": [],
-  "filledFromCache": [
-   "NBIS 2026-12-07",
-   "NBIS 2026-12-08",
-   "NBIS 2026-12-09",
-   "NBIS 2026-12-10",
-   "NBIS 2026-12-11",
-   "NBIS 2026-12-14",
-   "NBIS 2026-12-15",
-   "NBIS 2026-12-16",
-   "NBIS 2026-12-17",
-   "NBIS 2026-12-18"
+  "status": "warn",
+  "messages": [
+   "2026-12-21: contributions miss the index move by -34.0 pts. Likely an index change (rebalance, addition or removal): refresh the weights seed."
   ],
+  "spinAdjustments": [],
+  "filledFromCache": [],
   "source": "Yahoo Finance"
  },
  "index_moves": [
@@ -26,63 +17,63 @@
    "period": "1D",
    "order": 1,
    "label": "1 day",
-   "startDate": "2026-12-17",
-   "endDate": "2026-12-18",
-   "startLevel": 27406.29,
-   "endLevel": 27826.76,
-   "change": 420.47,
-   "changePct": 1.53,
-   "constituentSum": 418.13,
-   "residual": 2.34,
-   "top50Sum": 393.18,
-   "advancers": 83,
-   "decliners": 17
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-21",
+   "startLevel": 27826.76,
+   "endLevel": 27897.92,
+   "change": 71.16,
+   "changePct": 0.26,
+   "constituentSum": 105.15,
+   "residual": -34.0,
+   "top50Sum": 108.07,
+   "advancers": 48,
+   "decliners": 53
   },
   {
    "period": "1W",
    "order": 2,
    "label": "1 week",
-   "startDate": "2026-12-11",
-   "endDate": "2026-12-18",
-   "startLevel": 26312.85,
-   "endLevel": 27826.76,
-   "change": 1513.91,
-   "changePct": 5.75,
-   "constituentSum": 1503.57,
-   "residual": 10.34,
-   "top50Sum": 1495.19,
-   "advancers": 68,
-   "decliners": 33
+   "startDate": "2026-12-14",
+   "endDate": "2026-12-21",
+   "startLevel": 25951.63,
+   "endLevel": 27897.92,
+   "change": 1946.29,
+   "changePct": 7.5,
+   "constituentSum": 1971.61,
+   "residual": -25.32,
+   "top50Sum": 1964.34,
+   "advancers": 74,
+   "decliners": 27
   },
   {
    "period": "1M",
    "order": 3,
    "label": "1 month",
-   "startDate": "2026-11-18",
-   "endDate": "2026-12-18",
-   "startLevel": 27116.26,
-   "endLevel": 27826.76,
-   "change": 710.5,
-   "changePct": 2.62,
-   "constituentSum": 671.81,
-   "residual": 38.69,
-   "top50Sum": 650.04,
-   "advancers": 52,
-   "decliners": 49
+   "startDate": "2026-11-20",
+   "endDate": "2026-12-21",
+   "startLevel": 25028.98,
+   "endLevel": 27897.92,
+   "change": 2868.94,
+   "changePct": 11.46,
+   "constituentSum": 2862.42,
+   "residual": 6.52,
+   "top50Sum": 2820.78,
+   "advancers": 73,
+   "decliners": 28
   },
   {
    "period": "YTD",
    "order": 4,
    "label": "Year to date",
    "startDate": "2025-12-31",
-   "endDate": "2026-12-18",
+   "endDate": "2026-12-21",
    "startLevel": 25249.85,
-   "endLevel": 27826.76,
-   "change": 2576.91,
-   "changePct": 10.21,
-   "constituentSum": 2603.59,
-   "residual": -26.68,
-   "top50Sum": 2431.85,
+   "endLevel": 27897.92,
+   "change": 2648.07,
+   "changePct": 10.49,
+   "constituentSum": 2675.93,
+   "residual": -27.86,
+   "top50Sum": 2523.37,
    "advancers": 58,
    "decliners": 43
   },
@@ -90,128 +81,128 @@
    "period": "1Y",
    "order": 5,
    "label": "1 year",
-   "startDate": "2025-12-18",
-   "endDate": "2026-12-18",
-   "startLevel": 25019.37,
-   "endLevel": 27826.76,
-   "change": 2807.39,
-   "changePct": 11.22,
-   "constituentSum": 2779.2,
-   "residual": 28.19,
-   "top50Sum": 2713.9,
-   "advancers": 57,
-   "decliners": 44
+   "startDate": "2025-12-19",
+   "endDate": "2026-12-21",
+   "startLevel": 25346.18,
+   "endLevel": 27897.92,
+   "change": 2551.74,
+   "changePct": 10.07,
+   "constituentSum": 2573.96,
+   "residual": -22.22,
+   "top50Sum": 2410.21,
+   "advancers": 58,
+   "decliners": 43
   }
  ],
  "top5": {
   "1D": [
    {
-    "ticker": "MU",
-    "points": -77.25
+    "ticker": "AAPL",
+    "points": 28.94
    },
    {
-    "ticker": "AAPL",
-    "points": 61.56
+    "ticker": "AMZN",
+    "points": 26.05
    },
    {
     "ticker": "MSFT",
-    "points": 44.78
+    "points": 22.84
    },
    {
-    "ticker": "TSLA",
-    "points": 40.24
+    "ticker": "GOOGL",
+    "points": 20.63
    },
    {
-    "ticker": "NVDA",
-    "points": 38.99
+    "ticker": "AVGO",
+    "points": 19.24
    }
   ],
   "1W": [
    {
-    "ticker": "AMD",
-    "points": 192.6
-   },
-   {
     "ticker": "NVDA",
-    "points": 154.61
+    "points": 201.22
    },
    {
-    "ticker": "TSLA",
-    "points": 102.64
+    "ticker": "AMD",
+    "points": 200.67
    },
    {
     "ticker": "AVGO",
-    "points": 88.6
+    "points": 113.74
    },
    {
-    "ticker": "MU",
-    "points": 71.55
+    "ticker": "MSFT",
+    "points": 105.65
+   },
+   {
+    "ticker": "PLTR",
+    "points": 90.71
    }
   ],
   "1M": [
    {
-    "ticker": "MSFT",
-    "points": -195.49
+    "ticker": "MU",
+    "points": 298.35
+   },
+   {
+    "ticker": "META",
+    "points": 223.31
+   },
+   {
+    "ticker": "AVGO",
+    "points": 211.19
    },
    {
     "ticker": "CSCO",
-    "points": 170.86
-   },
-   {
-    "ticker": "PANW",
-    "points": 154.67
-   },
-   {
-    "ticker": "MU",
-    "points": 147.75
+    "points": 206.46
    },
    {
     "ticker": "PLTR",
-    "points": 139.36
+    "points": 185.79
    }
   ],
   "YTD": [
    {
     "ticker": "MU",
-    "points": 754.18
+    "points": 744.98
    },
    {
     "ticker": "AMD",
-    "points": 623.97
+    "points": 607.53
    },
    {
     "ticker": "NVDA",
-    "points": -509.73
+    "points": -507.24
    },
    {
     "ticker": "AAPL",
-    "points": 447.4
+    "points": 476.34
    },
    {
     "ticker": "PANW",
-    "points": 317.78
+    "points": 323.87
    }
   ],
   "1Y": [
    {
     "ticker": "MU",
-    "points": 807.39
+    "points": 773.11
    },
    {
     "ticker": "AMD",
-    "points": 651.23
+    "points": 609.05
    },
    {
     "ticker": "AAPL",
-    "points": 445.16
+    "points": 464.02
    },
    {
     "ticker": "NVDA",
-    "points": -370.22
+    "points": -445.05
    },
    {
     "ticker": "PANW",
-    "points": 316.02
+    "points": 321.06
    }
   ]
  }
