@@ -1,26 +1,15 @@
 {
  "meta": {
   "asOf": "2026-12-24",
-  "generatedAt": "2026-12-25 20:30 EST",
+  "generatedAt": "2026-12-25 21:34 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "warn",
   "messages": [
-   "2026-12-24: contributions miss the index move by +15.7 pts. Likely an index change (rebalance, addition or removal): refresh the weights seed."
+   "2026-12-24: contributions miss the index move by +16.0 pts. Likely an index change (rebalance, addition or removal): refresh the weights seed."
   ],
   "spinAdjustments": [],
-  "filledFromCache": [
-   "ALNY 2026-12-11",
-   "ALNY 2026-12-14",
-   "ALNY 2026-12-15",
-   "ALNY 2026-12-16",
-   "ALNY 2026-12-17",
-   "ALNY 2026-12-18",
-   "ALNY 2026-12-21",
-   "ALNY 2026-12-22",
-   "ALNY 2026-12-23",
-   "ALNY 2026-12-24"
-  ],
+  "filledFromCache": [],
   "source": "Yahoo Finance"
  },
  "index_moves": [
@@ -34,11 +23,11 @@
    "endLevel": 28003.51,
    "change": 138.47,
    "changePct": 0.5,
-   "constituentSum": 122.78,
-   "residual": 15.69,
-   "top50Sum": 99.99,
+   "constituentSum": 122.52,
+   "residual": 15.95,
+   "top50Sum": 99.88,
    "advancers": 74,
-   "decliners": 26
+   "decliners": 27
   },
   {
    "period": "1W",
@@ -50,9 +39,9 @@
    "endLevel": 28003.51,
    "change": 597.22,
    "changePct": 2.18,
-   "constituentSum": 583.64,
-   "residual": 13.58,
-   "top50Sum": 512.09,
+   "constituentSum": 583.38,
+   "residual": 13.84,
+   "top50Sum": 511.99,
    "advancers": 74,
    "decliners": 27
   },
@@ -66,9 +55,9 @@
    "endLevel": 28003.51,
    "change": 1789.34,
    "changePct": 6.83,
-   "constituentSum": 1754.81,
-   "residual": 34.53,
-   "top50Sum": 1716.98,
+   "constituentSum": 1754.55,
+   "residual": 34.79,
+   "top50Sum": 1716.89,
    "advancers": 67,
    "decliners": 34
   },
@@ -82,9 +71,9 @@
    "endLevel": 28003.51,
    "change": 2753.66,
    "changePct": 10.91,
-   "constituentSum": 2766.38,
-   "residual": -12.72,
-   "top50Sum": 2608.19,
+   "constituentSum": 2736.02,
+   "residual": 17.64,
+   "top50Sum": 2537.02,
    "advancers": 58,
    "decliners": 43
   },
@@ -98,9 +87,9 @@
    "endLevel": 28003.51,
    "change": 2347.36,
    "changePct": 9.15,
-   "constituentSum": 2386.18,
-   "residual": -38.82,
-   "top50Sum": 2300.35,
+   "constituentSum": 2355.29,
+   "residual": -7.93,
+   "top50Sum": 2229.97,
    "advancers": 57,
    "decliners": 44
   }
@@ -109,63 +98,63 @@
   "1D": [
    {
     "ticker": "MSFT",
-    "points": 22.2
+    "points": 22.18
    },
    {
     "ticker": "AAPL",
-    "points": 22.08
+    "points": 22.06
    },
    {
     "ticker": "MU",
-    "points": -15.67
+    "points": -15.65
    },
    {
     "ticker": "AMD",
-    "points": -13.58
+    "points": -13.57
    },
    {
     "ticker": "NVDA",
-    "points": 11.53
+    "points": 11.52
    }
   ],
   "1W": [
    {
     "ticker": "MU",
-    "points": -144.04
+    "points": -144.03
    },
    {
     "ticker": "AAPL",
-    "points": 115.43
+    "points": 115.41
    },
    {
     "ticker": "MSFT",
-    "points": 94.83
+    "points": 94.81
    },
    {
     "ticker": "AMZN",
-    "points": 73.54
+    "points": 73.53
    },
    {
     "ticker": "AMD",
-    "points": -54.41
+    "points": -54.4
    }
   ],
   "1M": [
    {
     "ticker": "AVGO",
-    "points": 215.35
+    "points": 215.36
    },
    {
     "ticker": "META",
-    "points": 203.28
+    "points": 203.27
    },
    {
     "ticker": "CSCO",
-    "points": 198.31
+    "points": 198.3
    },
    {
     "ticker": "MU",
-    "points": 189.87
+    "points": 189.89
    },
    {
     "ticker": "SPCX",
@@ -175,19 +164,19 @@
   "YTD": [
    {
     "ticker": "MU",
-    "points": 687.38
+    "points": 687.4
    },
    {
     "ticker": "AMD",
-    "points": 557.77
+    "points": 557.78
    },
    {
     "ticker": "NVDA",
-    "points": -503.0
+    "points": -503.01
    },
    {
     "ticker": "AAPL",
-    "points": 501.28
+    "points": 501.26
    },
    {
     "ticker": "PANW",
@@ -197,23 +186,23 @@
   "1Y": [
    {
     "ticker": "MU",
-    "points": 685.55
+    "points": 685.57
    },
    {
     "ticker": "AMD",
-    "points": 555.94
+    "points": 555.95
    },
    {
     "ticker": "NVDA",
-    "points": -526.81
+    "points": -526.83
    },
    {
     "ticker": "AAPL",
-    "points": 488.01
+    "points": 487.98
    },
    {
     "ticker": "PANW",
-    "points": 328.77
+    "points": 328.76
    }
   ]
  }
