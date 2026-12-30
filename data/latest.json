@@ -1,13 +1,24 @@
 {
  "meta": {
   "asOf": "2026-12-28",
-  "generatedAt": "2026-12-29 20:28 EST",
+  "generatedAt": "2026-12-29 21:05 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "ok",
   "messages": [],
   "spinAdjustments": [],
-  "filledFromCache": [],
+  "filledFromCache": [
+   "AEP 2026-12-14",
+   "AEP 2026-12-15",
+   "AEP 2026-12-16",
+   "AEP 2026-12-17",
+   "AEP 2026-12-18",
+   "AEP 2026-12-21",
+   "AEP 2026-12-22",
+   "AEP 2026-12-23",
+   "AEP 2026-12-24",
+   "AEP 2026-12-28"
+  ],
   "source": "Yahoo Finance"
  },
  "index_moves": [
@@ -21,10 +32,10 @@
    "endLevel": 27924.63,
    "change": -78.88,
    "changePct": -0.28,
-   "constituentSum": -69.18,
-   "residual": -9.7,
-   "top50Sum": -70.8,
-   "advancers": 48,
+   "constituentSum": -69.52,
+   "residual": -9.36,
+   "top50Sum": -71.02,
+   "advancers": 47,
    "decliners": 53
   },
   {
@@ -37,9 +48,9 @@
    "endLevel": 27924.63,
    "change": 26.71,
    "changePct": 0.1,
-   "constituentSum": -9.09,
-   "residual": 35.8,
-   "top50Sum": -45.75,
+   "constituentSum": -9.43,
+   "residual": 36.14,
+   "top50Sum": -45.87,
    "advancers": 66,
    "decliners": 35
   },
@@ -53,9 +64,9 @@
    "endLevel": 27924.63,
    "change": 1198.24,
    "changePct": 4.48,
-   "constituentSum": 1176.1,
-   "residual": 22.14,
-   "top50Sum": 1186.83,
+   "constituentSum": 1175.76,
+   "residual": 22.48,
+   "top50Sum": 1186.64,
    "advancers": 60,
    "decliners": 41
   },
@@ -69,11 +80,11 @@
    "endLevel": 27924.63,
    "change": 2674.78,
    "changePct": 10.59,
-   "constituentSum": 2666.84,
-   "residual": 7.94,
-   "top50Sum": 2477.71,
-   "advancers": 58,
-   "decliners": 43
+   "constituentSum": 2658.04,
+   "residual": 16.74,
+   "top50Sum": 2477.53,
+   "advancers": 57,
+   "decliners": 44
   },
   {
    "period": "1Y",
@@ -85,52 +96,52 @@
    "endLevel": 27924.63,
    "change": 2280.24,
    "changePct": 8.89,
-   "constituentSum": 2300.53,
-   "residual": -20.28,
-   "top50Sum": 2128.74,
-   "advancers": 57,
-   "decliners": 44
+   "constituentSum": 2291.98,
+   "residual": -11.74,
+   "top50Sum": 2128.53,
+   "advancers": 56,
+   "decliners": 45
   }
  ],
  "top5": {
   "1D": [
    {
     "ticker": "MU",
-    "points": -20.12
+    "points": -20.19
    },
    {
     "ticker": "TSLA",
-    "points": -17.88
+    "points": -17.93
    },
    {
     "ticker": "AAPL",
-    "points": -13.01
+    "points": -13.05
    },
    {
     "ticker": "AVGO",
-    "points": 12.64
+    "points": 12.68
    },
    {
     "ticker": "LRCX",
-    "points": 11.04
+    "points": 11.08
    }
   ],
   "1W": [
    {
     "ticker": "MU",
-    "points": -77.7
+    "points": -77.77
    },
    {
     "ticker": "AMD",
-    "points": -43.44
+    "points": -43.42
    },
    {
     "ticker": "AMZN",
-    "points": 22.01
+    "points": 22.0
    },
    {
     "ticker": "MSFT",
-    "points": 17.16
+    "points": 17.13
    },
    {
     "ticker": "WMT",
@@ -140,15 +151,15 @@
   "1M": [
    {
     "ticker": "AVGO",
-    "points": 203.22
+    "points": 203.26
    },
    {
     "ticker": "CSCO",
-    "points": 177.74
+    "points": 177.73
    },
    {
     "ticker": "MU",
-    "points": 145.0
+    "points": 144.93
    },
    {
     "ticker": "PANW",
@@ -156,17 +167,17 @@
    },
    {
     "ticker": "META",
-    "points": 138.57
+    "points": 138.54
    }
   ],
   "YTD": [
    {
     "ticker": "MU",
-    "points": 667.28
+    "points": 667.21
    },
    {
     "ticker": "AMD",
-    "points": 564.09
+    "points": 564.11
    },
    {
     "ticker": "NVDA",
@@ -174,21 +185,21 @@
    },
    {
     "ticker": "AAPL",
-    "points": 488.25
+    "points": 488.2
    },
    {
     "ticker": "PANW",
-    "points": 331.05
+    "points": 331.04
    }
   ],
   "1Y": [
    {
     "ticker": "MU",
-    "points": 668.17
+    "points": 668.11
    },
    {
     "ticker": "AMD",
-    "points": 562.37
+    "points": 562.39
    },
    {
     "ticker": "NVDA",
@@ -196,7 +207,7 @@
    },
    {
     "ticker": "AAPL",
-    "points": 477.76
+    "points": 477.72
    },
    {
     "ticker": "PANW",
