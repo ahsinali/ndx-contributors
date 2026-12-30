@@ -1,7 +1,7 @@
 {
  "meta": {
   "asOf": "2026-12-28",
-  "generatedAt": "2026-12-28 23:22 EST",
+  "generatedAt": "2026-12-29 20:28 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "ok",
@@ -22,7 +22,7 @@
    "change": -78.88,
    "changePct": -0.28,
    "constituentSum": -69.18,
-   "residual": -9.69,
+   "residual": -9.7,
    "top50Sum": -70.8,
    "advancers": 48,
    "decliners": 53
@@ -38,7 +38,7 @@
    "change": 26.71,
    "changePct": 0.1,
    "constituentSum": -9.09,
-   "residual": 35.81,
+   "residual": 35.8,
    "top50Sum": -45.75,
    "advancers": 66,
    "decliners": 35
@@ -54,7 +54,7 @@
    "change": 1198.24,
    "changePct": 4.48,
    "constituentSum": 1176.1,
-   "residual": 22.15,
+   "residual": 22.14,
    "top50Sum": 1186.83,
    "advancers": 60,
    "decliners": 41
@@ -67,10 +67,10 @@
    "endDate": "2026-12-28",
    "startLevel": 25249.85,
    "endLevel": 27924.63,
-   "change": 2674.79,
+   "change": 2674.78,
    "changePct": 10.59,
    "constituentSum": 2666.84,
-   "residual": 7.95,
+   "residual": 7.94,
    "top50Sum": 2477.71,
    "advancers": 58,
    "decliners": 43
