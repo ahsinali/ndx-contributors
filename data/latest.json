@@ -1,7 +1,7 @@
 {
  "meta": {
   "asOf": "2026-12-30",
-  "generatedAt": "2026-12-30 21:59 EST",
+  "generatedAt": "2026-12-31 20:32 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "warn",
@@ -24,7 +24,7 @@
    "change": -200.59,
    "changePct": -0.72,
    "constituentSum": -223.81,
-   "residual": 23.23,
+   "residual": 23.22,
    "top50Sum": -198.81,
    "advancers": 17,
    "decliners": 84
@@ -72,7 +72,7 @@
    "change": 2305.33,
    "changePct": 9.13,
    "constituentSum": 2289.17,
-   "residual": 16.17,
+   "residual": 16.16,
    "top50Sum": 2023.41,
    "advancers": 58,
    "decliners": 43
