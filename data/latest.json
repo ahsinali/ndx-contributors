@@ -1,28 +1,15 @@
 {
  "meta": {
   "asOf": "2026-12-31",
-  "generatedAt": "2026-12-31 22:07 EST",
+  "generatedAt": "2027-01-01 20:28 EST",
   "logStart": "2026-10-21",
   "seedDate": "2026-10-21",
   "status": "warn",
   "messages": [
-   "2026-12-31: no price for BKNG; day not logged",
-   "1-day contributions miss the index move by -290.8 pts.",
-   "No closing price for BKNG on 2026-12-31."
+   "2026-12-31: contributions miss the index move by -34.1 pts. Likely an index change (rebalance, addition or removal): refresh the weights seed."
   ],
   "spinAdjustments": [],
-  "filledFromCache": [
-   "BKNG 2026-12-16",
-   "BKNG 2026-12-17",
-   "BKNG 2026-12-18",
-   "BKNG 2026-12-21",
-   "BKNG 2026-12-22",
-   "BKNG 2026-12-23",
-   "BKNG 2026-12-24",
-   "BKNG 2026-12-28",
-   "BKNG 2026-12-29",
-   "BKNG 2026-12-30"
-  ],
+  "filledFromCache": [],
   "source": "Yahoo Finance"
  },
  "index_moves": [
@@ -36,11 +23,11 @@
    "endLevel": 27264.36,
    "change": -290.82,
    "changePct": -1.06,
-   "constituentSum": 0.0,
-   "residual": -290.82,
-   "top50Sum": 0.0,
-   "advancers": 0,
-   "decliners": 0
+   "constituentSum": -256.68,
+   "residual": -34.14,
+   "top50Sum": -238.38,
+   "advancers": 13,
+   "decliners": 88
   },
   {
    "period": "1W",
@@ -52,11 +39,11 @@
    "endLevel": 27264.36,
    "change": -739.15,
    "changePct": -2.64,
-   "constituentSum": -445.49,
-   "residual": -293.66,
-   "top50Sum": -424.23,
-   "advancers": 24,
-   "decliners": 77
+   "constituentSum": -702.18,
+   "residual": -36.98,
+   "top50Sum": -651.51,
+   "advancers": 15,
+   "decliners": 86
   },
   {
    "period": "1M",
@@ -67,12 +54,12 @@
    "startLevel": 27065.43,
    "endLevel": 27264.36,
    "change": 198.93,
-   "changePct": 0.74,
-   "constituentSum": 462.98,
-   "residual": -264.04,
-   "top50Sum": 474.38,
-   "advancers": 49,
-   "decliners": 52
+   "changePct": 0.73,
+   "constituentSum": 206.29,
+   "residual": -7.36,
+   "top50Sum": 228.55,
+   "advancers": 43,
+   "decliners": 58
   },
   {
    "period": "YTD",
@@ -84,11 +71,11 @@
    "endLevel": 27264.36,
    "change": 2014.51,
    "changePct": 7.98,
-   "constituentSum": 2345.36,
-   "residual": -330.85,
-   "top50Sum": 2122.1,
-   "advancers": 58,
-   "decliners": 43
+   "constituentSum": 2033.84,
+   "residual": -19.33,
+   "top50Sum": 1823.3,
+   "advancers": 57,
+   "decliners": 44
   },
   {
    "period": "1Y",
@@ -100,122 +87,122 @@
    "endLevel": 27264.36,
    "change": 2014.51,
    "changePct": 7.98,
-   "constituentSum": 2345.36,
-   "residual": -330.85,
-   "top50Sum": 2122.1,
-   "advancers": 58,
-   "decliners": 43
+   "constituentSum": 2033.84,
+   "residual": -19.33,
+   "top50Sum": 1823.3,
+   "advancers": 57,
+   "decliners": 44
   }
  ],
  "top5": {
   "1D": [
    {
+    "ticker": "MU",
+    "points": -26.28
+   },
+   {
+    "ticker": "NVDA",
+    "points": -20.56
+   },
+   {
     "ticker": "AAPL",
-    "points": 0.0
+    "points": -18.05
    },
    {
-    "ticker": "ABNB",
-    "points": 0.0
+    "ticker": "MSFT",
+    "points": -16.8
    },
    {
-    "ticker": "ADBE",
-    "points": 0.0
-   },
-   {
-    "ticker": "ADI",
-    "points": 0.0
-   },
-   {
-    "ticker": "ADP",
-    "points": 0.0
+    "ticker": "CSCO",
+    "points": -15.48
    }
   ],
   "1W": [
    {
     "ticker": "MU",
-    "points": -89.68
+    "points": -115.96
    },
    {
     "ticker": "NVDA",
-    "points": -58.48
-   },
-   {
-    "ticker": "META",
-    "points": -43.89
+    "points": -79.04
    },
    {
     "ticker": "AAPL",
-    "points": -38.93
+    "points": -56.98
    },
    {
-    "ticker": "GOOGL",
-    "points": -29.29
+    "ticker": "META",
+    "points": -46.73
+   },
+   {
+    "ticker": "MSFT",
+    "points": -32.23
    }
   ],
   "1M": [
    {
-    "ticker": "CSCO",
-    "points": 198.4
+    "ticker": "NVDA",
+    "points": -199.44
    },
    {
-    "ticker": "NVDA",
-    "points": -178.88
+    "ticker": "CSCO",
+    "points": 182.92
    },
    {
     "ticker": "AVGO",
-    "points": 153.87
+    "points": 138.81
    },
    {
     "ticker": "PLTR",
-    "points": 130.54
+    "points": 123.61
    },
    {
     "ticker": "PANW",
-    "points": 124.78
+    "points": 115.61
    }
   ],
   "YTD": [
    {
-    "ticker": "MU",
-    "points": 597.72
+    "ticker": "NVDA",
+    "points": -582.05
    },
    {
-    "ticker": "NVDA",
-    "points": -561.49
+    "ticker": "MU",
+    "points": 571.45
    },
    {
     "ticker": "AMD",
-    "points": 541.01
+    "points": 527.1
    },
    {
     "ticker": "AAPL",
-    "points": 462.33
+    "points": 444.28
    },
    {
     "ticker": "PANW",
-    "points": 355.04
+    "points": 345.86
    }
   ],
   "1Y": [
    {
-    "ticker": "MU",
-    "points": 597.72
+    "ticker": "NVDA",
+    "points": -582.05
    },
    {
-    "ticker": "NVDA",
-    "points": -561.49
+    "ticker": "MU",
+    "points": 571.45
    },
    {
     "ticker": "AMD",
-    "points": 541.01
+    "points": 527.1
    },
    {
     "ticker": "AAPL",
-    "points": 462.33
+    "points": 444.28
    },
    {
     "ticker": "PANW",
-    "points": 355.04
+    "points": 345.86
    }
   ]
  }
